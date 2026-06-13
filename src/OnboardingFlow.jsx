@@ -86,7 +86,7 @@ const s = {
 function Logo() {
   return (
     <div style={{ marginBottom: '6px' }}>
-      <span style={{ fontFamily: "'Bebas Neue', cursive", fontSize: '26px', color: C.orange, letterSpacing: '2px' }}>
+      <span style={{ fontFamily: "'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif", fontSize: '26px', color: C.orange, letterSpacing: '2px' }}>
         visianary
       </span>
       <span style={{ display: 'block', fontSize: '10px', color: C.muted, fontFamily: 'Manrope, sans-serif', letterSpacing: '1.5px', textTransform: 'uppercase', marginTop: '-2px' }}>
@@ -171,7 +171,7 @@ function ScreenHeading({ title, step }) {
   return (
     <>
       <h2 style={{
-        fontFamily: "'Bebas Neue', cursive", fontSize: '38px',
+        fontFamily: "'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif", fontSize: '38px',
         color: C.text, marginBottom: '4px', letterSpacing: '1px', lineHeight: '1',
       }}>
         {title}
@@ -245,7 +245,7 @@ export default function OnboardingFlow() {
             </div>
 
             <h1 style={{
-              fontFamily: "'Bebas Neue', cursive",
+              fontFamily: "'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif",
               fontSize: 'clamp(56px, 15vw, 72px)',
               lineHeight: '0.92', color: C.text,
               marginBottom: '28px', letterSpacing: '2px',
@@ -282,7 +282,7 @@ export default function OnboardingFlow() {
           <div style={{ display: 'flex', gap: '0', marginTop: '40px', borderTop: '1px solid rgba(10,14,18,0.08)', paddingTop: '24px' }}>
             {[['2,400+', 'Crew members'], ['840+', 'Productions'], ['$3.2M', 'Paid out']].map(([num, label], i) => (
               <div key={label} style={{ flex: 1, textAlign: 'center', borderRight: i < 2 ? '1px solid rgba(10,14,18,0.08)' : 'none' }}>
-                <div style={{ fontFamily: "'Bebas Neue', cursive", fontSize: '30px', color: C.orange }}>{num}</div>
+                <div style={{ fontFamily: "'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif", fontSize: '30px', color: C.orange }}>{num}</div>
                 <div style={{ fontFamily: 'Manrope, sans-serif', fontSize: '11px', color: C.muted, textTransform: 'uppercase', letterSpacing: '0.5px' }}>{label}</div>
               </div>
             ))}
@@ -761,7 +761,7 @@ export default function OnboardingFlow() {
           borderBottom: '1px solid rgba(10,14,18,0.08)',
           position: 'sticky', top: 0, zIndex: 10,
         }}>
-          <span style={{ fontFamily: "'Bebas Neue', cursive", fontSize: '22px', color: C.orange, letterSpacing: '1px' }}>
+          <span style={{ fontFamily: "'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif", fontSize: '22px', color: C.orange, letterSpacing: '1px' }}>
             visianary
           </span>
           <div style={{ display: 'flex', gap: '18px', alignItems: 'center' }}>
@@ -773,7 +773,7 @@ export default function OnboardingFlow() {
             <div style={{
               width: '32px', height: '32px', borderRadius: '50%',
               background: C.orange, display: 'flex', alignItems: 'center', justifyContent: 'center',
-              color: 'white', fontFamily: "'Bebas Neue', cursive", fontSize: '14px', cursor: 'pointer',
+              color: 'white', fontFamily: "'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif", fontSize: '14px', cursor: 'pointer',
             }}>
               {getInitials()}
             </div>
@@ -785,7 +785,7 @@ export default function OnboardingFlow() {
           {/* Welcome */}
           <div style={{ marginBottom: '20px' }}>
             <h2 style={{
-              fontFamily: "'Bebas Neue', cursive", fontSize: '34px',
+              fontFamily: "'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif", fontSize: '34px',
               color: C.text, marginBottom: '2px', letterSpacing: '1px',
             }}>
               WELCOME, {displayName.toUpperCase()}!
@@ -801,7 +801,7 @@ export default function OnboardingFlow() {
               <div style={{
                 width: '60px', height: '60px', borderRadius: '50%', flexShrink: 0,
                 background: C.orange, display: 'flex', alignItems: 'center', justifyContent: 'center',
-                color: 'white', fontFamily: "'Bebas Neue', cursive", fontSize: '22px', letterSpacing: '1px',
+                color: 'white', fontFamily: "'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif", fontSize: '22px', letterSpacing: '1px',
               }}>
                 {getInitials()}
               </div>
@@ -886,7 +886,7 @@ export default function OnboardingFlow() {
             display: 'flex', justifyContent: 'space-between', alignItems: 'center',
           }}>
             <div>
-              <p style={{ fontFamily: "'Bebas Neue', cursive", fontSize: '24px', color: 'white', margin: '0 0 2px', letterSpacing: '1px' }}>
+              <p style={{ fontFamily: "'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif", fontSize: '24px', color: 'white', margin: '0 0 2px', letterSpacing: '1px' }}>
                 BROWSE GIGS
               </p>
               <p style={{ fontFamily: 'Manrope, sans-serif', fontSize: '13px', color: 'rgba(255,255,255,0.8)', margin: 0 }}>
