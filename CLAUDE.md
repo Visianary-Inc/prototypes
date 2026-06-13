@@ -14,7 +14,7 @@
 ## Design System
 
 ### Fonts
-- **Headings**: Bebas Neue (Google Fonts) — all caps, bold, impactful
+- **Headings**: Trebuchet MS (web-safe system font: `'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif`) — all caps, bold, impactful. On the native iOS app, Fira Sans is the open stand-in (Trebuchet isn't available/licensable on iOS).
 - **Body / UI**: Manrope (Google Fonts)
 
 ### Color Palette
@@ -82,7 +82,7 @@
 
 **Content**:
 - Visianary logo (top left)
-- Headline (Bebas Neue): "STOP CHASING CREW" or "GET HIRED. SHOW UP. GET PAID."
+- Headline (Trebuchet MS): "STOP CHASING CREW" or "GET HIRED. SHOW UP. GET PAID."
 - Subtext (Manrope): "Visianary is the marketplace for film production jobs. Members of the crew get 25% more opportunities with us."
 - **Primary CTA button**: "Create Your Profile Now"
 - **Secondary link**: "Are you a producer? Book time with our sales rep →"
@@ -207,12 +207,12 @@
 ## Implementation Notes
 
 - Single `.jsx` file
-- Import Bebas Neue + Manrope from Google Fonts via `<style>` tag with `@import`
+- Import Manrope from Google Fonts via `<style>` tag with `@import`; Trebuchet MS is a system font stack (no import)
 - Use Tailwind utility classes for layout; use inline styles for design system colors (since Tailwind doesn't have these custom values without a config)
 - Light theme throughout — `--bg-primary` (#F1F6F7) as page background, `--text-primary` (#0A0E12) for text
 - Mobile-first layout, max-width 480px centered (this is a crew mobile app)
 - Smooth screen transitions (fade or slide)
-- The Visianary wordmark: use the word "visianary" in Bebas Neue, orange (`#F25C05`), followed by a small tagline
+- The Visianary wordmark: use the word "visianary" in Trebuchet MS, orange (`#F25C05`), followed by a small tagline
 
 ---
 
